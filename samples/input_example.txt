@@ -1,0 +1,5 @@
+Il cliente Mario Rossi ha inviato il documento da mario.rossi@example.com.
+Telefono: +39 347 123 4567
+Codice fiscale: RSSMRA80A01H501U
+IBAN: IT60X0542811101000000123456
+Server interno: 10.20.30.40

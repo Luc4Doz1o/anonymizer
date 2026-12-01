@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anonymizer"
+version = "0.1.0"
+description = "CLI tool to anonymize Italian DOCX documents before optional PDF conversion."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Codex" }
+]
+keywords = ["anonymization", "privacy", "redaction", "pii", "docx", "italian"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Text Processing"
+]
+dependencies = [
+  "python-docx>=1.1.2",
+  "python-pptx>=1.0.2",
+  "docx2pdf>=0.1.8",
+  "openpyxl>=3.1.0",
+  "presidio-analyzer>=2.2.355",
+  "presidio-anonymizer>=2.2.355"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=5.0",
+  "ruff>=0.4"
+]
+nlp = [
+  "spacy>=3.7"
+]
+
+[project.scripts]
+anonymizer = "anonymizer.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

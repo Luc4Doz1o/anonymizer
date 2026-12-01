@@ -1,0 +1,24 @@
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+public/assets/
+web-runs/
+build/
+dist/
+*.egg-info/
+coverage.xml
+.coverage
+reports/
+
+# dati potenzialmente sensibili / temporanei
+input/
+output/
+test_artifacts/
+tmp_smoke/
+.pytest_tmp/
+.env

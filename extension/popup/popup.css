@@ -1,0 +1,13 @@
+body{width:330px;margin:0;padding:14px;font:13px/1.45 system-ui,sans-serif;color:#1d2b2b;background:#fff}
+h1{font-size:15px;margin:0 0 6px}
+.status{margin:0 0 10px;padding:6px 8px;border-radius:6px;background:#eee}
+.status.ok{background:#dff3ea;color:#0b5a3a}
+.status.bad{background:#fbe0e0;color:#8a1c1c}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.field{display:block;margin:10px 0 0}
+.field input,.field select{display:block;width:100%;box-sizing:border-box;margin-top:3px;padding:5px 6px}
+.stats{margin:10px 0;color:#456}
+button{width:100%;padding:7px;border:0;border-radius:6px;background:#0f3d3e;color:#fff;font-weight:600;cursor:pointer}
+
+[hidden]{display:none!important}
+#perm button{margin-top:6px}

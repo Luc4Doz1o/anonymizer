@@ -1,0 +1,8 @@
+Il signor Lo Cicero Gennaro, nato a Caltagirone il 16.06.1956, abitante in Via delle Remore 26, ha un difetto congenito alla spalla destra. E' stato visitato dal dott. Bevilacqua, ortopedico di fama internazionale, con la diagnosi che prevede la valutazione per un intervento protesico di sostituzione dell'anca. Il Sig. pagherà il suo intervento grazie all'assicurazione privata, del ramo vita Generali S.P.A.; ci ha lasciato come impegno il suo IBAN IT60X0542811101000000123456. Puoi procedere alla creazione di un template di fattura?
+
+=====
+
+Appunti todo:
+- mantenere storico e coerenza di anonimizzazione nei vari prompt rireriti a una anonimizzazione iniziale
+- ragionare sugli O365 file, .md, .cvs, .txt per anonimizzare i medesimi
+- pdf?

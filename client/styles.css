@@ -1,0 +1,263 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe7;
+  --ink: #182126;
+  --muted: #5f6d73;
+  --panel: rgba(255, 252, 247, 0.9);
+  --line: rgba(24, 33, 38, 0.12);
+  --accent: #c75c2a;
+  --accent-dark: #8c3310;
+  --success: #2f6a4f;
+  --danger: #a43232;
+  --shadow: 0 18px 50px rgba(68, 47, 34, 0.14);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(199, 92, 42, 0.18), transparent 28%),
+    radial-gradient(circle at right 20%, rgba(47, 106, 79, 0.14), transparent 22%),
+    linear-gradient(180deg, #f7f2eb 0%, var(--bg) 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.page-shell {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+.hero {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero h1,
+.result-card h2,
+.report-section h3 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.hero h1 {
+  max-width: 11ch;
+  font-size: clamp(2.5rem, 5vw, 4.6rem);
+}
+
+.lede {
+  max-width: 60ch;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.panel,
+.result-card {
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+}
+
+.panel {
+  padding: 28px;
+}
+
+.upload-form {
+  display: grid;
+  gap: 20px;
+}
+
+.field {
+  display: grid;
+  gap: 10px;
+}
+
+.field span,
+.field legend {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+input[type="file"] {
+  width: 100%;
+  border: 1px dashed var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 16px;
+  font: inherit;
+}
+
+.mode-group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.hint-grid,
+.summary-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.hint-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  color: var(--muted);
+}
+
+.submit-button,
+.download-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  border-radius: 16px;
+  border: 0;
+  padding: 0 18px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.submit-button {
+  color: #fff9f4;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+}
+
+.submit-button:disabled {
+  cursor: progress;
+  opacity: 0.75;
+}
+
+.message {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+}
+
+.message.error {
+  color: var(--danger);
+  background: rgba(164, 50, 50, 0.08);
+}
+
+.message.neutral {
+  color: var(--muted);
+  background: rgba(24, 33, 38, 0.06);
+}
+
+.result-card {
+  margin-top: 24px;
+  padding: 24px;
+}
+
+.result-header,
+.section-header {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.download-link {
+  color: #fff;
+  background: var(--success);
+}
+
+.summary-grid {
+  margin: 24px 0;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.summary-grid article {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+  padding: 18px;
+}
+
+.metric {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.report-section {
+  display: grid;
+  gap: 16px;
+}
+
+.entity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.entity-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    width: min(100% - 20px, 960px);
+    padding-top: 28px;
+  }
+
+  .panel,
+  .result-card {
+    border-radius: 22px;
+    padding: 20px;
+  }
+
+  .result-header,
+  .section-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .download-link,
+  .submit-button {
+    width: 100%;
+  }
+}

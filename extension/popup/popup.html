@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Prompt Anonymizer</h1>
+  <p id="status" class="status">…</p>
+  <div id="perm" class="status bad" hidden>Il sito non ha ancora il permesso di eseguire l'estensione.<button id="grant">Concedi accesso a questo sito</button></div>
+
+  <label class="row"><input type="checkbox" id="enabled"> Attiva anonimizzazione</label>
+  <label class="row"><input type="checkbox" id="siteEnabled"> Attiva su <b id="host">questo sito</b></label>
+  <label class="row"><input type="checkbox" id="failClosed"> Blocca l'invio se il backend non risponde</label>
+
+  <label class="row"><input type="checkbox" id="scanFiles"> Blocca il caricamento di file con dati confidenziali (docx, pptx, xlsx, doc, ppt, xls, txt, md, csv)</label>
+
+  <label class="field">Modalità
+    <select id="mode">
+      <option value="pseudonymize">Pseudonimizza ([PERSONA_1], coerente)</option>
+      <option value="anonymize">Anonimizza ([PERSONA])</option>
+    </select>
+  </label>
+  <label class="field">Backend (solo localhost)
+    <input type="text" id="backendUrl" placeholder="http://127.0.0.1:3000">
+  </label>
+  <label class="field">Token (opzionale)
+    <input type="password" id="token" autocomplete="off">
+  </label>
+
+  <p id="stats" class="stats"></p>
+  <button id="save">Salva</button>
+  <script src="popup.js"></script>
+</body>
+</html>
